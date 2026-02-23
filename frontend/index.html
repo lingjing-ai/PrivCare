@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrivCare:At Home Private Health Self-Check Advisor</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1>PrivCare:At Home Private Health Self-Check Advisor</h1>
+        <p>Privacy-preserving local medical assistant</p>
+    </header>
+    
+    <div class="container">
+        <header class="card-header">
+            <p class="privacy-badge">🔒 Privacy: Images are processed locally, not uploaded to cloud or stored</p>
+        </header>
+        
+        <main>
+            <div class="upload-area" id="dropZone">
+                <div class="icon">⚕️</div>
+                <p>Click to take a photo or upload</p>
+                <p class="sub-text">Supports jpg, png</p>
+                <input type="file" id="fileInput" accept="image/*">
+            </div>
+
+            <div id="previewSection" class="hidden">
+                <div class="image-preview">
+                    <img id="previewImage" src="" alt="Preview">
+                    <button id="removeBtn" class="icon-btn">✕</button>
+                </div>
+                <button id="uploadBtn" class="btn primary full-width">Start AI Analysis</button>
+            </div>
+
+            <div id="loadingSection" class="hidden">
+                <div class="spinner"></div>
+                <p>AI Doctor is analyzing...</p>
+                <p class="sub-text">Please wait, analysis takes about 2-3 minutes</p>
+            </div>
+
+            <div id="resultSection" class="hidden">
+                <div class="risk-card">
+                    <div class="risk-title">STD Risk Level</div>
+                    <div class="risk-value" id="riskLevelText"></div>
+                </div>
+                <div class="result-card">
+                    <h3>⚕️ Analysis Report</h3>
+                    <p id="resultText"></p>
+                </div>
+                <div class="disclaimer">
+                    <small>⚠️ Disclaimer: This analysis is for reference only and does not replace professional medical diagnosis. Please consult a doctor for severe symptoms.</small>
+                </div>
+                <button id="resetBtn" class="btn secondary full-width">Check Again</button>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/showdown@2.1.0/dist/showdown.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
