@@ -54,17 +54,9 @@ The fine-tuning workflow, parameters, and evaluation details are documented in:
 
 ### 8. UI Screenshots
 <p align="center">
-  <img src="screenshots/screenshot-1.png" width="30%" />
-  <img src="screenshots/screenshot-2.png" width="30%" />
-  <img src="screenshots/screenshot-3.png" width="30%" />
+  <img src="screenshots/screenshot-1.png" alt="Home" width="18%" />
+  <img src="screenshots/screenshot-2.png" alt="Upload" width="18%" />
+  <img src="screenshots/screenshot-3.png" alt="Analysis" width="18%" />
+  <img src="screenshots/screenshot-4.png" alt="Result" width="18%" />
+  <img src="screenshots/screenshot-5.png" alt="Result Detail" width="18%" />
 </p>
-<p align="center">
-  <img src="screenshots/screenshot-4.png" width="45%" />
-  <img src="screenshots/screenshot-5.png" width="45%" />
-</p>
-
-### 9. References
-- https://pmc.ncbi.nlm.nih.gov/articles/PMC11098264/
-- https://pmc.ncbi.nlm.nih.gov/articles/PMC4135319/
-- https://pubmed.ncbi.nlm.nih.gov/16908356/
-- https://www.cdc.gov/sti-statistics/media/pdfs/2025/09/2023_STI_Surveillance_Report_FINAL_508.pdf
