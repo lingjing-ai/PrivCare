@@ -53,9 +53,15 @@ The fine-tuning workflow, parameters, and evaluation details are documented in:
 - `fine-tune/PrivCare_At_Home_Private_Health_Self_Check_Advisor.ipynb`
 
 ### 8. UI Screenshots
-![Home](screenshots/screenshot-1.png) ![Upload](screenshots/screenshot-2.png) ![Analysis](screenshots/screenshot-3.png)
-
-![Result](screenshots/screenshot-4.png) ![Result Detail](screenshots/screenshot-5.png)
+<p align="center">
+  <img src="screenshots/screenshot-1.png" width="30%" />
+  <img src="screenshots/screenshot-2.png" width="30%" />
+  <img src="screenshots/screenshot-3.png" width="30%" />
+</p>
+<p align="center">
+  <img src="screenshots/screenshot-4.png" width="45%" />
+  <img src="screenshots/screenshot-5.png" width="45%" />
+</p>
 
 ### 9. References
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC11098264/
