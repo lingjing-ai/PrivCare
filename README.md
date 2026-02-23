@@ -53,10 +53,12 @@ The fine-tuning workflow, parameters, and evaluation details are documented in:
 - `fine-tune/PrivCare_At_Home_Private_Health_Self_Check_Advisor.ipynb`
 
 ### 8. UI Screenshots
-<p align="center">
-  <img src="screenshots/screenshot-1.png" alt="Home" width="18%" />
-  <img src="screenshots/screenshot-2.png" alt="Upload" width="18%" />
-  <img src="screenshots/screenshot-3.png" alt="Analysis" width="18%" />
-  <img src="screenshots/screenshot-4.png" alt="Result" width="18%" />
-  <img src="screenshots/screenshot-5.png" alt="Result Detail" width="18%" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="screenshots/screenshot-1.png" alt="Home" width="18%" /><br>Home</td>
+    <td align="center"><img src="screenshots/screenshot-2.png" alt="Upload" width="18%" /><br>Upload</td>
+    <td align="center"><img src="screenshots/screenshot-3.png" alt="Analysis" width="18%" /><br>Analysis</td>
+    <td align="center"><img src="screenshots/screenshot-4.png" alt="Result" width="18%" /><br>Result</td>
+    <td align="center"><img src="screenshots/screenshot-5.png" alt="Result Detail" width="18%" /><br>Result Detail</td>
+  </tr>
+</table>
